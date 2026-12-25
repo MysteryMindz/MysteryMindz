@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150">
+<title>Nikil Allen R — AI Engineering</title>
+<style>@keyframes trace{to{stroke-dashoffset:-220}}.pulse{animation:trace 5s linear infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<defs><linearGradient id="bg"><stop stop-color="#0c1527"/><stop offset="1" stop-color="#102e40"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#427284"/></pattern>
+<path id="line" d="M450 75H545L590 30H690L735 75H900M545 75L590 120H690L735 75M590 75H660L705 30H810L855 75"/></defs>
+<rect width="900" height="150" rx="14" fill="url(#bg)"/><rect x="450" width="440" height="150" fill="url(#dots)" opacity=".5"/>
+<g fill="none" stroke-width="2"><use href="#line" stroke="#325568"/><use href="#line" class="pulse" stroke="#5eead4" stroke-dasharray="32 188"/></g>
+<g fill="#5eead4"><circle cx="545" cy="75" r="5"/><circle cx="590" cy="30" r="5"/><circle cx="690" cy="120" r="5"/><circle cx="735" cy="75" r="5"/><circle cx="810" cy="30" r="5"/><circle cx="660" cy="75" r="5"/></g>
+<text x="36" y="75" fill="#f8fafc" font-family="Verdana, sans-serif" font-size="48" font-weight="700">Nikil Allen R</text>
+<text x="39" y="113" fill="#5eead4" font-family="monospace" font-size="20" letter-spacing="4">AI ENGINEERING</text></svg>
