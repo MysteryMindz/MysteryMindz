@@ -7,7 +7,9 @@
   <a href="https://egc-vitc.pages.dev/">EGC website ↗</a>
 </p>
 
-I’m **Nikil**, a Computer Science student specializing in AI and ML at **VIT Chennai**. I’m working toward **forward deployed engineering**. My favorite part of building software is watching someone try it and discovering where my assumptions break.
+I’m **Nikil Allen**, a Computer Science student specialising in AI and ML at **VIT Chennai**. I build voice interfaces for people who find forms difficult to use, and tools that check what an AI agent has permission to do.
+
+I’m pursuing **forward-deployed engineering** because I want to work directly with the people using what I build. [Get in touch about remote, part-time internships →](https://www.linkedin.com/in/nikil-allen/)
 
 ## Project tour
 
@@ -15,7 +17,7 @@ I’m **Nikil**, a Computer Science student specializing in AI and ML at **VIT C
 
 [**MediBridge**](https://github.com/MysteryMindz/medibridge) uses pictures and audio to help a patient practise a fictional medication plan. [**Pakka**](https://github.com/MysteryMindz/pakka) lets patients fill out hospital forms by voice in English, Hindi or Tamil. Both are prototypes using sample data.
 
-[▶ Watch MediBridge](https://github.com/MysteryMindz/medibridge/blob/main/docs/demo/MediBridge-Demo.mp4) &nbsp; · &nbsp; [Try voice registration ↗](https://pakka-demo.onrender.com/h/demo-ggh/register?device=own)
+[▶ Watch MediBridge](https://github.com/MysteryMindz/medibridge/blob/main/docs/demo/MediBridge-Demo.mp4) &nbsp; · &nbsp; [How the handoff works](https://github.com/MysteryMindz/medibridge#architecture-and-connectivity) &nbsp; · &nbsp; [Try voice registration with fictional details ↗](https://pakka-demo.onrender.com/h/demo-ggh/register?device=own)
 
 **02 &nbsp; / &nbsp; Where should an AI assistant stop?**
 
@@ -25,7 +27,7 @@ I’m **Nikil**, a Computer Science student specializing in AI and ML at **VIT C
 
 **03 &nbsp; / &nbsp; What changes when a plan goes wrong?**
 
-[**VentureTwin**](https://github.com/MysteryMindz/fin02-twinventure) models how a setback affects a startup’s cash flow. [**FreshRoute**](https://github.com/MysteryMindz/freshroute-ps7) explores what a transport delay does to produce shipments. In both simulations, change one assumption and compare the result against the baseline.
+[**VentureTwin**](https://github.com/MysteryMindz/fin02-twinventure) models how a setback affects a startup’s cash flow. [**FreshRoute**](https://github.com/MysteryMindz/freshroute-ps7) explores what a transport delay does to produce shipments. Try holding the simulation seed fixed in VentureTwin and changing one assumption. Which week does the business run short of cash?
 
 [Simulate a startup ↗](https://venturetwin-demo.onrender.com/) &nbsp; · &nbsp; [Plan a shipment ↗](https://mysterymindz.github.io/freshroute-ps7/)
 
@@ -51,6 +53,10 @@ I’m **Nikil**, a Computer Science student specializing in AI and ML at **VIT C
 
 **Currently exploring** &nbsp; Agent evaluation · retrieval with citations · voice interfaces
 
-Outside the editor, I’m a founding member and Co-Secretary of VIT Chennai’s **Esports & Gaming Club**. I built [our website](https://egc-vitc.pages.dev/), work on robotics with **IEEE RAS** and host events for the **Dance Club**.
+## On campus
+
+I built and deployed the [**Esports & Gaming Club website**](https://egc-vitc.pages.dev/) with Astro and Cloudflare Pages. Students can find events, register and join our Discord. As a founding member and Co-Secretary, I also help run recruitment and coordinate the four departments behind those events.
+
+I work on robotics with **IEEE RAS** and host events with the **Dance Club**.
 
 [All repositories ↗](https://github.com/MysteryMindz?tab=repositories) &nbsp; · &nbsp; [Contribution history ↓](https://github.com/MysteryMindz#js-contribution-activity-description)
