@@ -25,11 +25,4 @@ I’m currently exploring how to test AI agents, set boundaries on tool use and 
 
 I co-founded VIT Chennai’s **Esports & Gaming Club**, serve as Co-Secretary and built the [club website](https://egc-vitc.pages.dev/). I also work on robotics projects with **IEEE RAS** and host events with the **Dance Club**.
 
-<details>
-<summary>Recent GitHub activity</summary>
-
-![Daily contributions for MysteryMindz](https://github-readme-activity-graph.vercel.app/graph?username=MysteryMindz&bg_color=0c1527&color=94a3b8&line=5eead4&point=f8fafc&hide_border=true&hide_title=true)
-
-[View contribution history](https://github.com/MysteryMindz#year-list-container)
-
-</details>
+[View my contribution graph ↓](https://github.com/MysteryMindz#js-contribution-activity-description)
