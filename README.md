@@ -1,8 +1,10 @@
-<img src="./header.svg" width="100%" alt="Nikil Allen · AI engineering and voice interfaces · A ringed planet above the Chennai skyline" />
+<img src="./header.svg" width="100%" alt="Nikil Allen · Forward-deployed engineering and AI/ML · A ringed planet above the Chennai skyline" />
 
 <p align="center"><a href="https://www.linkedin.com/in/nikil-allen/"><b>LinkedIn ↗</b></a>　·　<a href="https://egc-vitc.pages.dev/"><b>EGC website ↗</b></a>　·　<a href="#lab-notes">Lab notes ↓</a></p>
 
-I’m **Nikil**, a Computer Science student specialising in AI and ML at **VIT Chennai**. I’m interested in forward-deployed engineering. I like being close enough to the people using my software to find out what I missed.
+I’m **Nikil Allen**, a Computer Science student specialising in **AI/ML at VIT Chennai**. I’m working towards a **forward-deployed engineering** role. I want to work alongside users, understand how they get things done and stay involved through deployment.
+
+My focus is **agentic AI, AI governance and AI security**. One question ties them together for me. If someone asks an agent to summarise a document, how do we make sure the agent can’t also send it to someone else?
 
 ## Building for my campus
 
@@ -11,6 +13,8 @@ I’m **Nikil**, a Computer Science student specialising in AI and ML at **VIT C
 When we started EGC, students needed a way to find events, register and get into our Discord. I built and deployed the club website to bring those steps together. As a founding member and Co-Secretary, I also help run recruitment and coordinate events across four departments.
 
 ## Lab notes
+
+I’m exploring how to check an agent’s permissions, trace answers back to sources and design interfaces that people can understand. These are student experiments.
 
 **Can someone practise a medication plan without reading a screen?**  
 [Watch the three-minute MediBridge demo](https://github.com/MysteryMindz/medibridge/blob/main/docs/demo/MediBridge-Demo.mp4) · [Inspect the prototype](https://github.com/MysteryMindz/medibridge)
@@ -28,8 +32,8 @@ Ask about a robotics activity, open a cited passage and compare it with the answ
 | Project | What the demo covers |
 | --- | --- |
 | [Pakka](https://github.com/MysteryMindz/pakka) | Voice registration in Tamil, Hindi and English using fictional hospital records. |
-| [TaskFence](https://github.com/MysteryMindz/clash-cyb02-taskfence#scope) | Scripted checks on a document read and a simulated send. No real email is sent. |
-| [VentureTwin](https://github.com/MysteryMindz/fin02-twinventure) | An early simulation of cash flow under different assumptions, using synthetic data. |
+| [TaskFence](https://github.com/MysteryMindz/clash-cyb02-taskfence#scope) | Three scripted examples of permission checks on a document read and a simulated send. They don’t measure real-world attack detection. |
+| [VentureTwin](https://github.com/MysteryMindz/fin02-twinventure) | Partial alpha. Compare cash flow across simulated setbacks using synthetic data. |
 | [Araxys](https://github.com/MysteryMindz/Decentralized_Mesh_Observer) | An SOS travelling across an ESP32 mesh to a dashboard. |
 
 </details>
