@@ -1,62 +1,41 @@
-<img src="./header.svg" width="100%" alt="Nikil Allen R · AI engineering and accessible software · Chennai at dusk" />
+<img src="./header.svg" width="100%" alt="Nikil Allen · AI engineering and voice interfaces · A ringed planet above the Chennai skyline" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nikil-allen/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
-  <a href="#project-tour">Project tour</a> &nbsp; · &nbsp;
-  <a href="#workbench">Workbench</a> &nbsp; · &nbsp;
-  <a href="https://egc-vitc.pages.dev/">EGC website ↗</a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/nikil-allen/"><b>LinkedIn ↗</b></a>　·　<a href="https://egc-vitc.pages.dev/"><b>EGC website ↗</b></a>　·　<a href="#lab-notes">Lab notes ↓</a></p>
 
-I’m **Nikil Allen**, a Computer Science student specialising in AI and ML at **VIT Chennai**. I build voice interfaces for people who find forms difficult to use, and tools that check what an AI agent has permission to do.
+I’m **Nikil**, a Computer Science student specialising in AI and ML at **VIT Chennai**. I’m interested in forward-deployed engineering. I like being close enough to the people using my software to find out what I missed.
 
-I’m pursuing **forward-deployed engineering** because I want to work directly with the people using what I build. [Get in touch about remote, part-time internships →](https://www.linkedin.com/in/nikil-allen/)
+## Building for my campus
 
-## Project tour
+[**Esports & Gaming Club ↗**](https://egc-vitc.pages.dev/)　 /　 Astro · Cloudflare Pages
 
-**01 &nbsp; / &nbsp; Can someone use a hospital app without reading a screen?**
+When we started EGC, students needed a way to find events, register and get into our Discord. I built and deployed the club website to bring those steps together. As a founding member and Co-Secretary, I also help run recruitment and coordinate events across four departments.
 
-[**MediBridge**](https://github.com/MysteryMindz/medibridge) uses pictures and audio to help a patient practise a fictional medication plan. [**Pakka**](https://github.com/MysteryMindz/pakka) lets patients fill out hospital forms by voice in English, Hindi or Tamil. Both are prototypes using sample data.
+## Lab notes
 
-[▶ Watch MediBridge](https://github.com/MysteryMindz/medibridge/blob/main/docs/demo/MediBridge-Demo.mp4) &nbsp; · &nbsp; [How the handoff works](https://github.com/MysteryMindz/medibridge#architecture-and-connectivity) &nbsp; · &nbsp; [Try voice registration with fictional details ↗](https://pakka-demo.onrender.com/h/demo-ggh/register?device=own)
+**Can someone practise a medication plan without reading a screen?**  
+[Watch the three-minute MediBridge demo](https://github.com/MysteryMindz/medibridge/blob/main/docs/demo/MediBridge-Demo.mp4) · [Inspect the prototype](https://github.com/MysteryMindz/medibridge)
 
-**02 &nbsp; / &nbsp; Where should an AI assistant stop?**
+Follow a fictional plan from a reviewer to a patient using pictures and audio. The interesting design problem is how to tell whether someone understood an instruction. Matching a box alone can’t tell you that.
 
-[**PromptGuard**](https://github.com/Mystery-Mindz/promptguard) examines how an agent’s actions drift from its goal. [**TaskFence**](https://github.com/MysteryMindz/clash-cyb02-taskfence) checks the exact action before it happens. Permission to summarize a document shouldn’t let an assistant send it.
+**Where did the answer come from?**  
+[Try RAS Guide](https://mysterymindz.github.io/ieee-ras-rag-assistant/) · [Read the retrieval code](https://github.com/MysteryMindz/ieee-ras-rag-assistant)
 
-[Explore the permission checks →](https://github.com/MysteryMindz/clash-cyb02-taskfence#verification) &nbsp; · &nbsp; [See an offline draft workflow →](https://github.com/MysteryMindz/clash-ai01-offline-voice)
-
-**03 &nbsp; / &nbsp; What changes when a plan goes wrong?**
-
-[**VentureTwin**](https://github.com/MysteryMindz/fin02-twinventure) models how a setback affects a startup’s cash flow. [**FreshRoute**](https://github.com/MysteryMindz/freshroute-ps7) explores what a transport delay does to produce shipments. Try holding the simulation seed fixed in VentureTwin and changing one assumption. Which week does the business run short of cash?
-
-[Simulate a startup ↗](https://venturetwin-demo.onrender.com/) &nbsp; · &nbsp; [Plan a shipment ↗](https://mysterymindz.github.io/freshroute-ps7/)
+Ask about a robotics activity, open a cited passage and compare it with the answer. This independent student experiment can fall back to quoting the source when the model is unavailable.
 
 <details>
-<summary><b>Explore eight more projects</b> · robotics, computer vision, retrieval and apps</summary>
+<summary><b>More experiments</b> · prototypes and work in progress</summary>
 
-| Project | What to look for |
+| Project | What the demo covers |
 | --- | --- |
-| [RAS Guide](https://github.com/MysteryMindz/ieee-ras-rag-assistant) | [Ask a question](https://mysterymindz.github.io/ieee-ras-rag-assistant/) and inspect the passages behind the answer. |
-| [Sentinel](https://github.com/MysteryMindz/Sentinel) | [Replay tracked movement](https://sentinel-edge-safety.vercel.app) and compare incident thresholds. |
-| [Araxys](https://github.com/MysteryMindz/Decentralized_Mesh_Observer) | Follow an SOS across an ESP32 mesh. |
-| [UAV disturbance detection](https://github.com/MysteryMindz/autonomous-uav-disturbance-detection-esp32) | Trace bench telemetry from sensors to the browser. |
-| [EdgeCart](https://github.com/MysteryMindz/edgecart-bacse291) | Measure ESP32-CAM image transfer reliability. |
-| [Smart Shopping Cart](https://github.com/MysteryMindz/smart-shopping-cart) | See how simulated scans update a bill. |
-| [DailyDashboard](https://github.com/MysteryMindz/daily-dashboard) | Explore offline storage and optional sync in Flutter. |
-| [Ghost Protocol](https://github.com/MysteryMindz/Ghost_Protocol) | Switch between student, teacher and sponsor views in a mock mentorship platform. |
+| [Pakka](https://github.com/MysteryMindz/pakka) | Voice registration in Tamil, Hindi and English using fictional hospital records. |
+| [TaskFence](https://github.com/MysteryMindz/clash-cyb02-taskfence#scope) | Scripted checks on a document read and a simulated send. No real email is sent. |
+| [VentureTwin](https://github.com/MysteryMindz/fin02-twinventure) | An early simulation of cash flow under different assumptions, using synthetic data. |
+| [Araxys](https://github.com/MysteryMindz/Decentralized_Mesh_Observer) | An SOS travelling across an ESP32 mesh to a dashboard. |
 
 </details>
 
-## Workbench
+---
 
-![Python, FastAPI, TypeScript, React, Flutter, SQLite, Git and GitHub](https://skillicons.dev/icons?i=py,fastapi,ts,react,flutter,sqlite,git,github&perline=8)
+**Beyond code**　I work on robotics with IEEE RAS and host events with the Dance Club.
 
-**Currently exploring** &nbsp; Agent evaluation · retrieval with citations · voice interfaces
-
-## On campus
-
-I built and deployed the [**Esports & Gaming Club website**](https://egc-vitc.pages.dev/) with Astro and Cloudflare Pages. Students can find events, register and join our Discord. As a founding member and Co-Secretary, I also help run recruitment and coordinate the four departments behind those events.
-
-I work on robotics with **IEEE RAS** and host events with the **Dance Club**.
-
-[All repositories ↗](https://github.com/MysteryMindz?tab=repositories) &nbsp; · &nbsp; [Contribution history ↓](https://github.com/MysteryMindz#js-contribution-activity-description)
+[Open to remote, part-time internships ↗](https://www.linkedin.com/in/nikil-allen/)　 ·　 [All repositories](https://github.com/MysteryMindz?tab=repositories)
